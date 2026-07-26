@@ -1,0 +1,4 @@
+interface:
+  display_name: "V-Hot"
+  short_description: "Orchestrate Unity hot-update delivery workflows"
+  default_prompt: "Use $v-hot to deliver a Unity VContainer, HybridCLR, and YooAsset workflow through Unity Pipeline."

@@ -1,0 +1,23 @@
+{
+  "name": "com.cydione.v-hot",
+  "version": "0.1.0",
+  "displayName": "V-Hot",
+  "description": "Unity Pipeline extensions for VContainer architecture, HybridCLR hot-update builds, YooAsset content builds, and offline validation.",
+  "unity": "6000.0",
+  "author": {
+    "name": "cyDione",
+    "url": "https://github.com/cyDione/V-Hot"
+  },
+  "keywords": [
+    "v-hot",
+    "pipeline",
+    "mcp",
+    "hybridclr",
+    "yooasset",
+    "vcontainer",
+    "unitask"
+  ],
+  "dependencies": {
+    "com.unity.pipeline": "0.4.0-exp.1"
+  }
+}

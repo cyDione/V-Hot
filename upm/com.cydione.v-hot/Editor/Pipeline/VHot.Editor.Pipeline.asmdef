@@ -1,0 +1,28 @@
+{
+  "name": "VHot.Editor.Pipeline",
+  "rootNamespace": "VHot.Editor.Pipeline",
+  "references": [
+    "VHot.Editor",
+    "Unity.Pipeline",
+    "Unity.Nuget.Newtonsoft-Json"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [
+    "VHOT_PIPELINE"
+  ],
+  "versionDefines": [
+    {
+      "name": "com.unity.pipeline",
+      "expression": "",
+      "define": "VHOT_PIPELINE"
+    }
+  ],
+  "noEngineReferences": false
+}
